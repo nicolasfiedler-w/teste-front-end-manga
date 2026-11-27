@@ -7,7 +7,16 @@
     "start": "node server.js",
     "dev": "node --watch server.js"
   },
-  "keywords": ["manga", "manhwa", "gibi", "api", "rest"],
+  "keywords": [
+    "manga",
+    "manhwa",
+    "gibi",
+    "api",
+    "rest"
+  ],
   "author": "Manga Base Team",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1"
+  }
 }

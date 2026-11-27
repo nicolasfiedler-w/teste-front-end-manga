@@ -43,5 +43,59 @@
     "senha": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
     "created_at": "2026-10-09T23:13:26.204Z",
     "updated_at": "2026-10-09T23:13:26.204Z"
+  },
+  {
+    "id": 6,
+    "nome": "Usuario Teste",
+    "email": "teste1795739385320@example.com",
+    "nome_usuario": "teste_1795739385320",
+    "senha": "df1712ebcdbc94149c4f6ab8a497a74cac41a7c7fdcf6660e9ac70298831eeee",
+    "created_at": "2026-11-27T00:29:45.568Z",
+    "updated_at": "2026-11-27T00:29:45.568Z"
+  },
+  {
+    "id": 7,
+    "nome": "Usuario Teste",
+    "email": "teste1795739550367@example.com",
+    "nome_usuario": "teste_1795739550367",
+    "senha": "df1712ebcdbc94149c4f6ab8a497a74cac41a7c7fdcf6660e9ac70298831eeee",
+    "created_at": "2026-11-27T00:32:30.607Z",
+    "updated_at": "2026-11-27T00:32:30.607Z"
+  },
+  {
+    "id": 8,
+    "nome": "Usuario Teste",
+    "email": "teste1795739563622@example.com",
+    "nome_usuario": "teste_1795739563622",
+    "senha": "df1712ebcdbc94149c4f6ab8a497a74cac41a7c7fdcf6660e9ac70298831eeee",
+    "created_at": "2026-11-27T00:32:43.822Z",
+    "updated_at": "2026-11-27T00:32:43.822Z"
+  },
+  {
+    "id": 9,
+    "nome": "Usuario Teste",
+    "email": "teste1795739621500@example.com",
+    "nome_usuario": "teste_1795739621500",
+    "senha": "df1712ebcdbc94149c4f6ab8a497a74cac41a7c7fdcf6660e9ac70298831eeee",
+    "created_at": "2026-11-27T00:33:41.711Z",
+    "updated_at": "2026-11-27T00:33:41.711Z"
+  },
+  {
+    "id": 10,
+    "nome": "Usuario Teste",
+    "email": "teste1795739687125@example.com",
+    "nome_usuario": "teste_1795739687125",
+    "senha": "df1712ebcdbc94149c4f6ab8a497a74cac41a7c7fdcf6660e9ac70298831eeee",
+    "created_at": "2026-11-27T00:34:47.345Z",
+    "updated_at": "2026-11-27T00:34:47.345Z"
+  },
+  {
+    "id": 11,
+    "nome": "Usuario Teste",
+    "email": "teste1795739772253@example.com",
+    "nome_usuario": "teste_1795739772253",
+    "senha": "df1712ebcdbc94149c4f6ab8a497a74cac41a7c7fdcf6660e9ac70298831eeee",
+    "created_at": "2026-11-27T00:36:12.460Z",
+    "updated_at": "2026-11-27T00:36:12.460Z"
   }
 ]
